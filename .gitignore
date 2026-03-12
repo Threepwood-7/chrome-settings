@@ -1,0 +1,37 @@
+ygit.cmd
+
+# Local tooling scratch area
+.tmp-chromium/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+AnyCPU/
+
+# .NET test and coverage artifacts
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+packages/
+*.nupkg
+
+# Publish output
+publish/
+
+# OS noise
+Thumbs.db
+Desktop.ini

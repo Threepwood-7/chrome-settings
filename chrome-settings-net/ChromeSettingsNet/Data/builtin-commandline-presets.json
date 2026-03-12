@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "default",
+      "name": "Default",
+      "description": "Remove managed privacy args from the draft command line while keeping unrelated args.",
+      "tier": "default",
+      "includes_risky": false,
+      "action": "remove",
+      "args": []
+    },
+    {
+      "id": "privacy-balanced",
+      "name": "Privacy Balanced",
+      "description": "Reduce background networking, telemetry noise, and first-run nagging while keeping normal browsing behavior intact.",
+      "tier": "balanced",
+      "includes_risky": false,
+      "action": "add",
+      "args": [
+        "--disable-background-networking",
+        "--disable-domain-reliability",
+        "--metrics-recording-only",
+        "--no-first-run",
+        "--no-pings",
+        "--no-service-autorun"
+      ]
+    },
+    {
+      "id": "privacy-strict",
+      "name": "Privacy Strict",
+      "description": "Balanced plus component-background pruning and more aggressive suppression of default-browser and promo surfaces.",
+      "tier": "strict",
+      "includes_risky": false,
+      "action": "add",
+      "args": [
+        "--disable-background-networking",
+        "--disable-domain-reliability",
+        "--metrics-recording-only",
+        "--no-first-run",
+        "--no-pings",
+        "--no-service-autorun",
+        "--disable-component-extensions-with-background-pages",
+        "--disable-default-apps",
+        "--no-default-browser-check",
+        "--disable-default-browser-promo",
+        "--disable-speech-api"
+      ]
+    },
+    {
+      "id": "privacy-paranoid",
+      "name": "Privacy Paranoid",
+      "description": "Strict plus crash-report suppression and stronger shutdown of optional web speech and prompt surfaces.",
+      "tier": "paranoid",
+      "includes_risky": true,
+      "action": "add",
+      "args": [
+        "--disable-background-networking",
+        "--disable-domain-reliability",
+        "--metrics-recording-only",
+        "--no-first-run",
+        "--no-pings",
+        "--no-service-autorun",
+        "--disable-component-extensions-with-background-pages",
+        "--disable-default-apps",
+        "--no-default-browser-check",
+        "--disable-default-browser-promo",
+        "--disable-speech-api",
+        "--disable-breakpad"
+      ]
+    },
+    {
+      "id": "privacy-extreme",
+      "name": "Privacy Extreme",
+      "description": "Paranoid plus explicit notification and speech-synthesis shutdown for the most stripped-down command-line profile that still avoids disabling core update and Safe Browsing protections.",
+      "tier": "extreme",
+      "includes_risky": true,
+      "action": "add",
+      "args": [
+        "--disable-background-networking",
+        "--disable-domain-reliability",
+        "--metrics-recording-only",
+        "--no-first-run",
+        "--no-pings",
+        "--no-service-autorun",
+        "--disable-component-extensions-with-background-pages",
+        "--disable-default-apps",
+        "--no-default-browser-check",
+        "--disable-default-browser-promo",
+        "--disable-speech-api",
+        "--disable-speech-synthesis-api",
+        "--disable-notifications",
+        "--disable-breakpad"
+      ]
+    }
+  ]
+}

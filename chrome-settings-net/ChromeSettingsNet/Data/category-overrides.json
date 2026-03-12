@@ -1,0 +1,18 @@
+﻿{
+    "WebRtcIPHandling":  "Network",
+    "MetricsReportingEnabled":  "Privacy",
+    "CloudReportingEnabled":  "Privacy",
+    "CloudProfileReportingEnabled":  "Privacy",
+    "EnableMediaRouter":  "Annoyances",
+    "ShowCastIconInToolbar":  "Annoyances",
+    "BackgroundModeEnabled":  "Performance",
+    "DevToolsGenAiSettings":  "AI/Assistant",
+    "GenAiDefaultSettings":  "AI/Assistant",
+    "HelpMeWriteSettings":  "AI/Assistant",
+    "HelpMeReadSettings":  "AI/Assistant",
+    "TabOrganizerSettings":  "Annoyances",
+    "TabCompareSettings":  "Annoyances",
+    "UrlKeyedAnonymizedDataCollectionEnabled":  "Privacy",
+    "AccessCodeCastEnabled":  "Security",
+    "RemoteAccessHostAllowRemoteAccessConnections":  "Security"
+}
